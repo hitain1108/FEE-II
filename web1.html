@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeVerse Login</title>
+    <link rel="stylesheet" href="codeverse1.css">
+</head>
+<style>
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    height:100vh;
+    background:linear-gradient(135deg,#173d90,#57b5ff);
+    overflow:hidden;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 80px;
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:40px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+}
+
+.circle{
+    position:absolute;
+    border-radius:50%;
+    filter:blur(3px);
+}
+
+.red{
+    width:180px;
+    height:180px;
+    background:#ff6b6b;
+    top:180px;
+    left:220px;
+}
+
+.white{
+    width:170px;
+    height:170px;
+    background:white;
+    right:180px;
+    bottom:120px;
+}
+
+.login-box{
+    width:360px;
+    padding:35px;
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(12px);
+    border-radius:18px;
+
+    box-shadow:0 8px 30px rgba(0,0,0,.3);
+
+    text-align:center;
+}
+
+.login-box h2{
+    color:white;
+    font-size:32px;
+}
+
+.login-box p{
+    color:#eee;
+    margin-top:8px;
+    margin-bottom:25px;
+}
+
+.login-box input{
+    width:100%;
+    padding:14px;
+    margin:10px 0;
+    border:none;
+    border-radius:8px;
+    outline:none;
+}
+
+.login-box button{
+    width:100%;
+    padding:14px;
+    margin-top:15px;
+    background:#ff9800;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:17px;
+    transition:.3s;
+}
+
+.login-box button:hover{
+    background:#ff7b00;
+}
+
+.login-box a{
+    display:block;
+    margin-top:15px;
+    color:white;
+    text-decoration:none;
+    font-size:14px;
+}
+
+.signup{
+    margin-top:18px;
+    color:white;
+}
+
+.signup span{
+    color:#ffd54f;
+    cursor:pointer;
+    font-weight:bold;
+}
+</style>
+<body>
+
+<nav>
+    <div class="logo">CodeVerse</div>
+
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Courses</a></li>
+        <li><a href="#">About</a></li>
+    </ul>
+</nav>
+
+<div class="circle red"></div>
+<div class="circle white"></div>
+
+<div class="login-box">
+    <h2>Welcome Back</h2>
+    <p>Login to continue</p>
+
+    <input type="text" placeholder="Username">
+
+  
+    <input type="password" placeholder="Password ">
+
+    <button>Login</button>
+
+    <a href="#">Forgot Password?</a>
+
+    <p class="signup">
+        Don't have an account?
+        <span>Sign Up</span>
+    </p>
+
+</div>
+
+</body>
+</html>
